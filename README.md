@@ -1,7 +1,5 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sekuya&pause=1000&color=6C3E36&random=true&width=435&lines=Welcome+to+my+Git!;Bem-vindo+ao+meu+Git!;Willkommen+auf+meinem+Git!" alt="Typing SVG" /></a>
 
-## Hi there 👋
-
 <!--
 **EduRosin/EduRosin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
