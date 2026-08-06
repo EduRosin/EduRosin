@@ -1,4 +1,4 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sekuya&pause=1000&color=6C3E36&random=true&width=435&lines=Welcome+to+my+Git!;Bem-vindo+ao+meu+Git!;Willkommen+auf+meinem+Git!" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sekuya&pause=1000&color=82553B&width=435&lines=Bem-vindo+ao+meu+Git!;Welcome+to+my+git!;willkommen+auf+meinen+git!" alt="Typing SVG" /></a>
 
 <!--https://devicon.dev/-->
 <div style="display: inline_block"><br>
